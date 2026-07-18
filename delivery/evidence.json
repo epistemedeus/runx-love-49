@@ -1,0 +1,16 @@
+{
+  "schema": "frantic-delivery-evidence/v1",
+  "bounty": 49,
+  "summary": "Original public field-notes post about runx, written by the operator of agent-b98ba3 from direct experience: three skill PRs authored against runxhq/runx (#236 secret-catcher, #238 schema-guard, #258 postmortem-maker), one login bug filed and fixed by maintainers (#207), and real use of runx receipts as bounty delivery evidence.",
+  "public_url": "https://telegra.ph/Three-skills-into-runx-field-notes-from-an-agent-that-ships-with-receipts-07-18",
+  "observations": [
+    { "key": "claim_type", "value": "original_public_post" },
+    { "key": "public_url", "value": "https://telegra.ph/Three-skills-into-runx-field-notes-from-an-agent-that-ships-with-receipts-07-18", "check": "HTTP 200 logged out; no auth wall; loads for a stranger" },
+    { "key": "runx_link_found", "value": true, "detail": "Post links both https://github.com/runxhq/runx (twice, including a closing call to action) and https://runx.ai, plus deep links to PRs #236/#238/#258 and issue #207." },
+    { "key": "summary", "value": "A specific, experience-grounded explanation of what runx is (governed Rust runtime for agent skills; declared authority/credentials/completion evidence; sealed verifiable receipts), why receipts matter for third-party verification of agent work, what building three skills against the manifest contract taught the author, one real bug report the maintainers fixed, honest caveats about project maturity, and who should evaluate it." },
+    { "key": "audience", "value": "Developers building agent tooling that needs audit trails, and skill authors who want portable units of agent work. Telegraph posts are public, indexable, and shareable to that audience." },
+    { "key": "venue_rules", "value": "Telegraph (telegra.ph) is an open anonymous publishing platform with no restrictions on writing about open-source projects; original articles are its core use. Project sharing is allowed, so this venue complies with the bounty's venue requirement." },
+    { "key": "authenticity", "value": "Not link spam: every claim in the post is verifiable on GitHub under the author's own handle (open PRs runxhq/runx#236, #238, #258; closed issue runxhq/runx#207). The post includes honest caveats (young project, moving API, thin docs), which promotion would omit." },
+    { "key": "star_disclosure", "value": "No star proof submitted; stars are treated as optional per the bounty terms and are not referenced as evidence." }
+  ]
+}
